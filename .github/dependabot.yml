@@ -28,8 +28,3 @@ updates:
       # Drop when @n8n/node-cli ships a typescript-eslint whose peer range allows 7.
       - dependency-name: typescript
         update-types: ["version-update:semver-major"]
-      # eslint-plugin-n8n-nodes-base 2.0.0 calls context.getFilename, which eslint 10
-      # removed, so `n8n-node lint` crashes (PR #5). @n8n/node-cli also pins eslint 9.
-      # Drop when eslint-plugin-n8n-nodes-base and @n8n/node-cli support eslint 10.
-      - dependency-name: eslint
-        update-types: ["version-update:semver-major"]
