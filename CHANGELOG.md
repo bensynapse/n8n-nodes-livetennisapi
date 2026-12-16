@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.2 — 2026-12-16
+
+- n8n lists the node in its Integrations directory as an official node, verified by n8n:
+  https://n8n.io/integrations/live-tennis-api/
+- The npm homepage is now https://livetennisapi.com/integrations/n8n.
+- The README opens with the Live Tennis API header. Its links go to the website, the docs,
+  a free key, pricing, the n8n directory page and this changelog. No change to the node itself.
+
 ## 0.2.1 — 2026-10-23
 
 - The source now lives at https://github.com/bensynapse/n8n-nodes-livetennisapi.

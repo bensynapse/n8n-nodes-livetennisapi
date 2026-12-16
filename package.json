@@ -1,9 +1,9 @@
 {
   "name": "n8n-nodes-livetennisapi",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "n8n community node for the Live Tennis API — real-time tennis scores, matches, players, fixtures, rankings, head-to-head and the 1968–2022 results archive",
   "license": "MIT",
-  "homepage": "https://github.com/bensynapse/n8n-nodes-livetennisapi",
+  "homepage": "https://livetennisapi.com/integrations/n8n",
   "bugs": {
     "url": "https://github.com/bensynapse/n8n-nodes-livetennisapi/issues"
   },
