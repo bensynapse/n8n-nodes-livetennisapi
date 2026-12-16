@@ -1,8 +1,18 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/livetennisapi/.github/main/profile/banner.jpg" alt="Live Tennis API" width="640">
+
 # n8n-nodes-livetennisapi
+
+**The official n8n node for the [Live Tennis API](https://livetennisapi.com), verified by n8n.**
 
 [![CI](https://github.com/bensynapse/n8n-nodes-livetennisapi/actions/workflows/ci.yml/badge.svg)](https://github.com/bensynapse/n8n-nodes-livetennisapi/actions/workflows/ci.yml)
 [![npm version](https://img.shields.io/npm/v/n8n-nodes-livetennisapi)](https://www.npmjs.com/package/n8n-nodes-livetennisapi)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md)
+
+[**Website**](https://livetennisapi.com/integrations/n8n) · [**Documentation**](https://docs.livetennisapi.com) · [**Get a free API key**](https://livetennisapi.com/subscribe/free) · [**Pricing**](https://livetennisapi.com/pricing) · [**n8n directory**](https://n8n.io/integrations/live-tennis-api/) · [**Changelog**](CHANGELOG.md)
+
+</div>
 
 This is an n8n community node for the [Live Tennis API](https://livetennisapi.com) — real-time
 tennis scores, match data, player profiles, fixtures, rankings, head-to-head records and a
